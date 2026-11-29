@@ -118,6 +118,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 060900	에이전트AI		KR	kosdaq	코스닥	KRW	ST
 445090	에이직랜드		KR	kosdaq	코스닥	KRW	ST
 295310	에이치브이엠		KR	kosdaq	코스닥	KRW	ST
+0061P0	에이치스틸		KR	konex	코넥스	KRW	ST
 072990	에이치시티		KR	kosdaq	코스닥	KRW	ST
 044990	에이치엔에스하이텍		KR	kosdaq	코스닥	KRW	ST
 239610	에이치엘사이언스		KR	kosdaq	코스닥	KRW	ST
@@ -284,6 +285,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 440320	오픈놀		KR	kosdaq	코스닥	KRW	ST
 049480	오픈베이스		KR	kosdaq	코스닥	KRW	ST
 394280	오픈엣지테크놀로지		KR	kosdaq	코스닥	KRW	ST
+309930	온길 넥스트		KR	kosdaq	코스닥	KRW	ST
 476060	온코닉테라퓨틱스		KR	kosdaq	코스닥	KRW	ST
 382150	온코크로스		KR	kosdaq	코스닥	KRW	ST
 005320	온타이드		KR	kospi	코스피	KRW	ST
@@ -646,7 +648,6 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 120030	조선선재		KR	kospi	코스피	KRW	ST
 034940	조아제약		KR	kosdaq	코스닥	KRW	ST
 067000	조이시티		KR	kosdaq	코스닥	KRW	ST
-309930	조이웍스앤코		KR	kosdaq	코스닥	KRW	ST
 018470	조일알미늄		KR	kospi	코스피	KRW	ST
 002600	조흥		KR	kospi	코스피	KRW	ST
 018700	졸스		KR	kosdaq	코스닥	KRW	ST
