@@ -1,5 +1,4 @@
 symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
-001540	안국약품		KR	kosdaq	코스닥	KRW	ST
 053800	안랩		KR	kosdaq	코스닥	KRW	ST
 251280	안지오랩		KR	konex	코넥스	KRW	ST
 065660	안트로젠		KR	kosdaq	코스닥	KRW	ST
@@ -346,6 +345,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 016880	웅진		KR	kospi	코스피	KRW	ST
 095720	웅진씽크빅		KR	kospi	코스피	KRW	ST
 396470	워트		KR	kosdaq	코스닥	KRW	ST
+205500	원		KR	kosdaq	코스닥	KRW	ST
 005820	원림		KR	kospi	코스피	KRW	ST
 307280	원바이오젠		KR	kosdaq	코스닥	KRW	ST
 032940	원익		KR	kosdaq	코스닥	KRW	ST
@@ -439,6 +439,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 084370	유진테크		KR	kosdaq	코스닥	KRW	ST
 240600	유진테크놀로지		KR	kosdaq	코스닥	KRW	ST
 001200	유진투자증권		KR	kospi	코스피	KRW	ST
+0175C0	유캐스트		KR	kosdaq	코스닥	KRW	ST
 179900	유티아이		KR	kosdaq	코스닥	KRW	ST
 263050	유틸렉스		KR	kosdaq	코스닥	KRW	ST
 000100	유한양행		KR	kospi	코스피	KRW	ST
@@ -793,7 +794,6 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 391710	코닉오토메이션		KR	kosdaq	코스닥	KRW	ST
 047770	코데즈컴바인		KR	kosdaq	코스닥	KRW	ST
 080530	코디		KR	kosdaq	코스닥	KRW	ST
-417310	코람코더원리츠		KR	kospi	코스피	KRW	RT
 357120	코람코라이프인프라리츠		KR	kospi	코스피	KRW	RT
 104540	코렌텍		KR	kosdaq	코스닥	KRW	ST
 027050	코리아나		KR	kosdaq	코스닥	KRW	ST
