@@ -1326,6 +1326,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 162300	신스틸		KR	kosdaq	코스닥	KRW	ST
 002800	신신제약		KR	kosdaq	코스닥	KRW	ST
 0091W0	신영스팩11호		KR	kosdaq	코스닥	KRW	ST
+0231Y0	신영스팩12호		KR	kosdaq	코스닥	KRW	ST
 005800	신영와코루		KR	kospi	코스피	KRW	ST
 001720	신영증권		KR	kospi	코스피	KRW	ST
 009270	신원		KR	kospi	코스피	KRW	ST
@@ -1498,4 +1499,3 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 297570	아틀라스링크		KR	kosdaq	코스닥	KRW	ST
 321820	아티스트컴퍼니		KR	kosdaq	코스닥	KRW	ST
 102950	아하		KR	konex	코넥스	KRW	ST
-001540	안국약품		KR	kosdaq	코스닥	KRW	ST
