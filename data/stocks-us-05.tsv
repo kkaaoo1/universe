@@ -1,4 +1,6 @@
 symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
+PNNT	페넌트파크 인베스트먼트	PENNANTPARK INVEST CORP	US	NYS	뉴욕증권거래소	USD	COMMON
+PFLT	페넌트파크 플로팅 레이트 캐피털	PENNANTPARK FLOATING RATE CAP LTD	US	NYS	뉴욕증권거래소	USD	COMMON
 PEN	페넘브라	PENUMBRA INC	US	NYS	뉴욕증권거래소	USD	COMMON
 FENC	페넥 파머슈티컬스	FENNEC PHARMACEUTICALS INC	US	NAS	나스닥	USD	COMMON
 PMT	페니맥 모기지 인베스트먼트	PENNYMAC MORTGAGE INVESTMENT TRUST	US	NYS	뉴욕증권거래소	USD	COMMON
