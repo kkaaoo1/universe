@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T06:03:53.612016+00:00",
+  "generated_at": "2026-12-09T03:34:17.148520+00:00",
   "markets": {
     "KR": {
-      "count": 2880,
+      "count": 2879,
       "files": [
         "stocks-kr-01.tsv",
         "stocks-kr-02.tsv"
       ]
     },
     "US": {
-      "count": 6579,
+      "count": 6582,
       "files": [
         "stocks-us-01.tsv",
         "stocks-us-02.tsv",
