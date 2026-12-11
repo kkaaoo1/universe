@@ -1,5 +1,4 @@
 symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
-053800	안랩		KR	kosdaq	코스닥	KRW	ST
 251280	안지오랩		KR	konex	코넥스	KRW	ST
 065660	안트로젠		KR	kosdaq	코스닥	KRW	ST
 001780	알루코		KR	kospi	코스피	KRW	ST
@@ -193,6 +192,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 182400	엔케이젠바이오텍코리아		KR	kosdaq	코스닥	KRW	ST
 348370	엔켐		KR	kosdaq	코스닥	KRW	ST
 134580	엔키AX		KR	kosdaq	코스닥	KRW	ST
+0091L0	엔키화이트햇		KR	kosdaq	코스닥	KRW	ST
 069410	엔텔스		KR	kosdaq	코스닥	KRW	ST
 227950	엔투텍		KR	kosdaq	코스닥	KRW	ST
 048830	엔피케이		KR	kosdaq	코스닥	KRW	ST
@@ -352,6 +352,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 240810	원익IPS		KR	kosdaq	코스닥	KRW	ST
 074600	원익QnC		KR	kosdaq	코스닥	KRW	ST
 104830	원익머트리얼즈		KR	kosdaq	코스닥	KRW	ST
+263700	원익에이치앤엑스		KR	kosdaq	코스닥	KRW	ST
 014190	원익큐브		KR	kosdaq	코스닥	KRW	ST
 217820	원익피앤이		KR	kosdaq	코스닥	KRW	ST
 030530	원익홀딩스		KR	kosdaq	코스닥	KRW	ST
@@ -661,6 +662,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 044380	주연테크		KR	kospi	코스피	KRW	ST
 072020	중앙백신		KR	kosdaq	코스닥	KRW	ST
 000440	중앙에너비스		KR	kosdaq	코스닥	KRW	ST
+054180	중앙오션		KR	kosdaq	코스닥	KRW	ST
 051980	중앙첨단소재		KR	kosdaq	코스닥	KRW	ST
 221800	지구홀딩스		KR	kosdaq	코스닥	KRW	ST
 228760	지노믹트리		KR	kosdaq	코스닥	KRW	ST
@@ -745,7 +747,6 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 063080	컴투스홀딩스		KR	kosdaq	코스닥	KRW	ST
 307930	컴퍼니케이		KR	kosdaq	코스닥	KRW	ST
 079190	케스피온		KR	kosdaq	코스닥	KRW	ST
-263700	케어랩스		KR	kosdaq	코스닥	KRW	ST
 214370	케어젠		KR	kosdaq	코스닥	KRW	ST
 221980	케이디켐		KR	kosdaq	코스닥	KRW	ST
 038530	케이바이오랩스		KR	kosdaq	코스닥	KRW	ST

@@ -865,7 +865,6 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 233250	메디안디노스틱		KR	konex	코넥스	KRW	ST
 014100	메디앙스		KR	kosdaq	코스닥	KRW	ST
 236340	메디젠휴먼케어		KR	konex	코넥스	KRW	ST
-054180	메디콕스		KR	kosdaq	코스닥	KRW	ST
 086900	메디톡스		KR	kosdaq	코스닥	KRW	ST
 078160	메디포스트		KR	kosdaq	코스닥	KRW	ST
 138040	메리츠금융지주		KR	kospi	코스피	KRW	ST
@@ -1499,3 +1498,4 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 321820	아티스트컴퍼니		KR	kosdaq	코스닥	KRW	ST
 102950	아하		KR	konex	코넥스	KRW	ST
 001540	안국약품		KR	kosdaq	코스닥	KRW	ST
+053800	안랩		KR	kosdaq	코스닥	KRW	ST
