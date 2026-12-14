@@ -1,4 +1,5 @@
 symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
+053800	안랩		KR	kosdaq	코스닥	KRW	ST
 251280	안지오랩		KR	konex	코넥스	KRW	ST
 065660	안트로젠		KR	kosdaq	코스닥	KRW	ST
 001780	알루코		KR	kospi	코스피	KRW	ST
@@ -328,6 +329,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 073560	우리손에프앤지		KR	kosdaq	코스닥	KRW	ST
 037400	우리엔터프라이즈		KR	kosdaq	코스닥	KRW	ST
 153490	우리이앤엘하루틴		KR	kosdaq	코스닥	KRW	ST
+0227D0	우리투자제1호스팩		KR	kosdaq	코스닥	KRW	ST
 101170	우림피티에스		KR	kosdaq	코스닥	KRW	ST
 006980	우성		KR	kospi	코스피	KRW	ST
 011300	우성머티리얼스		KR	kospi	코스피	KRW	ST
@@ -1281,6 +1283,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 003535	한화투자증권우		KR	kospi	코스피	KRW	ST
 498390	한화플러스제5호스팩		KR	kosdaq	코스닥	KRW	ST
 0127E0	한화플러스제6호스팩		KR	kosdaq	코스닥	KRW	ST
+0159C0	해드림에너지		KR	konex	코넥스	KRW	ST
 195870	해성디에스		KR	kospi	코스피	KRW	ST
 034810	해성산업		KR	kosdaq	코스닥	KRW	ST
 03481K	해성산업1우		KR	kosdaq	코스닥	KRW	ST
