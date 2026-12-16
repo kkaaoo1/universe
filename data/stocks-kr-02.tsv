@@ -74,7 +74,6 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 306040	에스제이그룹		KR	kosdaq	코스닥	KRW	ST
 217910	에스제이켐		KR	konex	코넥스	KRW	ST
 398120	에스지헬스케어		KR	kosdaq	코스닥	KRW	ST
-473000	에스케이증권제12호스팩		KR	kosdaq	코스닥	KRW	ST
 473950	에스케이증권제13호스팩		KR	kosdaq	코스닥	KRW	ST
 0205H0	에스케이증권제14호기업인수목적		KR	kosdaq	코스닥	KRW	ST
 475660	에스켐		KR	kosdaq	코스닥	KRW	ST
@@ -423,7 +422,6 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 054930	유신		KR	kosdaq	코스닥	KRW	ST
 069330	유아이디		KR	kosdaq	코스닥	KRW	ST
 049520	유아이엘		KR	kosdaq	코스닥	KRW	ST
-474490	유안타제16호스팩		KR	kosdaq	코스닥	KRW	ST
 493790	유안타제17호스팩		KR	kosdaq	코스닥	KRW	ST
 003470	유안타증권		KR	kospi	코스피	KRW	ST
 003475	유안타증권우		KR	kospi	코스피	KRW	ST
