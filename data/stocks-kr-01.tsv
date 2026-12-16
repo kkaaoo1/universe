@@ -1257,7 +1257,6 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 258790	소프트캠프		KR	kosdaq	코스닥	KRW	ST
 066910	손오공		KR	kosdaq	코스닥	KRW	ST
 215090	솔디펜스		KR	kosdaq	코스닥	KRW	ST
-238500	솔루믹스		KR	konex	코넥스	KRW	ST
 336370	솔루스첨단소재		KR	kospi	코스피	KRW	ST
 33637K	솔루스첨단소재1우		KR	kospi	코스피	KRW	ST
 33637L	솔루스첨단소재2우B		KR	kospi	코스피	KRW	ST
@@ -1499,3 +1498,4 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 321820	아티스트컴퍼니		KR	kosdaq	코스닥	KRW	ST
 102950	아하		KR	konex	코넥스	KRW	ST
 001540	안국약품		KR	kosdaq	코스닥	KRW	ST
+053800	안랩		KR	kosdaq	코스닥	KRW	ST
