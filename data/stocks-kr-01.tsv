@@ -41,6 +41,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 025440	DH오토웨어		KR	kosdaq	코스닥	KRW	ST
 001530	DI동일		KR	kospi	코스피	KRW	ST
 015590	DKME		KR	kospi	코스피	KRW	ST
+086450	DK센텔리안		KR	kosdaq	코스닥	KRW	ST
 000210	DL		KR	kospi	코스피	KRW	ST
 000215	DL우		KR	kospi	코스피	KRW	ST
 375500	DL이앤씨		KR	kospi	코스피	KRW	ST
@@ -659,7 +660,6 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 460850	동국씨엠		KR	kospi	코스피	KRW	ST
 075970	동국알앤에스		KR	kosdaq	코스닥	KRW	ST
 460860	동국제강		KR	kospi	코스피	KRW	ST
-086450	동국제약		KR	kosdaq	코스닥	KRW	ST
 001230	동국홀딩스		KR	kospi	코스피	KRW	ST
 023450	동남합성		KR	kospi	코스피	KRW	ST
 004140	동방		KR	kospi	코스피	KRW	ST
@@ -678,7 +678,6 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 000640	동아제약		KR	kospi	코스피	KRW	ST
 028100	동아지질		KR	kospi	코스피	KRW	ST
 001520	동양		KR	kospi	코스피	KRW	ST
-001527	동양2우B		KR	kospi	코스피	KRW	ST
 084670	동양고속		KR	kospi	코스피	KRW	ST
 060380	동양에스텍		KR	kosdaq	코스닥	KRW	ST
 001525	동양우		KR	kospi	코스피	KRW	ST
@@ -1499,3 +1498,4 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 321820	아티스트컴퍼니		KR	kosdaq	코스닥	KRW	ST
 102950	아하		KR	konex	코넥스	KRW	ST
 001540	안국약품		KR	kosdaq	코스닥	KRW	ST
+053800	안랩		KR	kosdaq	코스닥	KRW	ST
