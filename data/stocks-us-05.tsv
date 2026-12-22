@@ -1,4 +1,7 @@
 symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
+PCG/B	퍼시픽 가스 앤드 일렉트릭 우선주 B(5.500% 누적)	PACIFIC GAS & ELECTRIC CO 5 1/2% 1ST CUM PFD USD25	US	AMS	아멕스	USD	COMMON
+PCG/C	퍼시픽 가스 앤드 일렉트릭 우선주 C(5.000% 누적)	PACIFIC GAS & ELECTRIC CO 5% 1ST CUM PFD USD25	US	AMS	아멕스	USD	COMMON
+PCG/D	퍼시픽 가스 앤드 일렉트릭 우선주 D(5.000% 누적 상환)	PACIFIC GAS & ELECTRIC CO 5% 1ST CUM RED PFD USD25	US	AMS	아멕스	USD	COMMON
 PCG/E	퍼시픽 가스 앤드 일렉트릭 우선주 E(5.000% 누적 상환)	PACIFIC GAS & ELECTRIC CO 5% 1ST CUM RED A PFD USD25	US	AMS	아멕스	USD	COMMON
 PCG/G	퍼시픽 가스 앤드 일렉트릭 우선주 G(4.800% 누적 상환)	PACIFIC GAS & ELECTRIC CO 4.80% 1ST CUM RED PFD USD25	US	AMS	아멕스	USD	COMMON
 PCG/H	퍼시픽 가스 앤드 일렉트릭 우선주 H(4.500% 누적 상환)	PACIFIC GAS & ELECTRIC CO 4.50% 1ST CUM RED PFD USD25	US	AMS	아멕스	USD	COMMON
