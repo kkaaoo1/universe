@@ -275,7 +275,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 039200	오스코텍		KR	kosdaq	코스닥	KRW	ST
 226400	오스테오닉		KR	kosdaq	코스닥	KRW	ST
 031510	오스템		KR	kosdaq	코스닥	KRW	ST
-342870	오아		KR	kosdaq	코스닥	KRW	ST
+342870	오아투엑스		KR	kosdaq	코스닥	KRW	ST
 368970	오에스피		KR	kosdaq	코스닥	KRW	ST
 138080	오이솔루션		KR	kosdaq	코스닥	KRW	ST
 080580	오킨스전자		KR	kosdaq	코스닥	KRW	ST
@@ -317,6 +317,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 122870	와이지엔터테인먼트		KR	kosdaq	코스닥	KRW	ST
 011690	와이투솔루션		KR	kospi	코스피	KRW	ST
 079000	와토스코리아		KR	kosdaq	코스닥	KRW	ST
+114630	우노머티리얼즈		KR	kosdaq	코스닥	KRW	ST
 403490	우듬지팜		KR	kosdaq	코스닥	KRW	ST
 316140	우리금융지주		KR	kospi	코스피	KRW	ST
 032820	우리기술		KR	kosdaq	코스닥	KRW	ST
@@ -601,6 +602,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 122310	제노레이		KR	kosdaq	코스닥	KRW	ST
 361390	제노코		KR	kosdaq	코스닥	KRW	ST
 066830	제노텍		KR	konex	코넥스	KRW	ST
+0158J0	제논		KR	kosdaq	코스닥	KRW	ST
 225220	제놀루션		KR	kosdaq	코스닥	KRW	ST
 123330	제닉		KR	kosdaq	코스닥	KRW	ST
 381620	제닉스로보틱스		KR	kosdaq	코스닥	KRW	ST
@@ -1051,7 +1053,6 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 220180	폴라리스AI핸디		KR	kosdaq	코스닥	KRW	ST
 234100	폴라리스세원		KR	kosdaq	코스닥	KRW	ST
 041020	폴라리스오피스		KR	kosdaq	코스닥	KRW	ST
-114630	폴라리스우노		KR	kosdaq	코스닥	KRW	ST
 487580	폴레드		KR	kosdaq	코스닥	KRW	ST
 290720	푸드나무		KR	kosdaq	코스닥	KRW	ST
 005670	푸드웰		KR	kosdaq	코스닥	KRW	ST
