@@ -1,4 +1,5 @@
 symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
+001540	안국약품		KR	kosdaq	코스닥	KRW	ST
 053800	안랩		KR	kosdaq	코스닥	KRW	ST
 251280	안지오랩		KR	konex	코넥스	KRW	ST
 065660	안트로젠		KR	kosdaq	코스닥	KRW	ST
@@ -739,6 +740,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 377300	카카오페이		KR	kospi	코스피	KRW	ST
 140430	카티스		KR	kosdaq	코스닥	KRW	ST
 042000	카페24		KR	kosdaq	코스닥	KRW	ST
+0271H0	칼선		KR	konex	코넥스	KRW	ST
 313760	캐리		KR	kosdaq	코스닥	KRW	ST
 071850	캐스텍코리아		KR	kosdaq	코스닥	KRW	ST
 198080	캐프		KR	kosdaq	코스닥	KRW	ST
@@ -1164,7 +1166,6 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 002960	한국쉘석유		KR	kospi	코스피	KRW	ST
 017890	한국알콜		KR	kosdaq	코스닥	KRW	ST
 000240	한국앤컴퍼니		KR	kospi	코스피	KRW	ST
-080720	한국유니온제약		KR	kosdaq	코스닥	KRW	ST
 123890	한국자산신탁		KR	kospi	코스피	KRW	ST
 015760	한국전력		KR	kospi	코스피	KRW	ST
 041460	한국전자인증		KR	kosdaq	코스닥	KRW	ST

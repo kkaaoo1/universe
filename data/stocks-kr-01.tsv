@@ -997,6 +997,7 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 496320	본시스템즈		KR	konex	코넥스	KRW	ST
 206950	볼빅		KR	konex	코넥스	KRW	ST
 003000	부광약품		KR	kospi	코스피	KRW	ST
+080720	부광유니파마		KR	kosdaq	코스닥	KRW	ST
 001270	부국증권		KR	kospi	코스피	KRW	ST
 001275	부국증권우		KR	kospi	코스피	KRW	ST
 026940	부국철강		KR	kospi	코스피	KRW	ST
@@ -1498,4 +1499,3 @@ symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
 297570	아틀라스링크		KR	kosdaq	코스닥	KRW	ST
 321820	아티스트컴퍼니		KR	kosdaq	코스닥	KRW	ST
 102950	아하		KR	konex	코넥스	KRW	ST
-001540	안국약품		KR	kosdaq	코스닥	KRW	ST

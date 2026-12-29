@@ -1,4 +1,5 @@
 symbol	name	english_name	market	exchange	exchange_name	currency	asset_type
+FCFS	퍼스트캐시 홀딩스	FIRSTCASH HOLDINGS INC	US	NAS	나스닥	USD	COMMON
 CATX	퍼스펙티브 테라퓨틱스	PERSPECTIVE THERAPEUTICS INC	US	AMS	아멕스	USD	COMMON
 PCG	퍼시픽 가스 앤드 일렉트릭	PG&E CORP	US	NYS	뉴욕증권거래소	USD	COMMON
 PCG/A	퍼시픽 가스 앤드 일렉트릭 우선주 A(6.000% 누적 상환)	PACIFIC GAS & ELECTRIC CO 6% 1ST CUM RED PFD USD25	US	AMS	아멕스	USD	COMMON
